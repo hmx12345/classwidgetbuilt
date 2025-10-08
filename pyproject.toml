@@ -158,4 +158,21 @@ select = [
 "__init__.py" = ["F401"]
 
 [tool.uv.sources]
-pycses = {git = "https://github.com/SmartTeachCN/pycses.git"}
+pycses = {git = "https://gitee.com/hmx_0x7c13/pycses.git"}
+
+[tool.setuptools]
+
+
+[tool.setuptools.packages.find]
+where = ["."]
+exclude = [
+  "ui*",
+  "img*",
+  "data*",
+  "font*",
+  "i18n*",
+  "view*",
+  "audio*",
+  "Scripts*",
+  "installer*",
+]

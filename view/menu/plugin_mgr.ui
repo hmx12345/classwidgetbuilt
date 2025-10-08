@@ -64,7 +64,7 @@
            <item>
             <widget class="SubtitleLabel" name="SubtitleLabel">
              <property name="text">
-              <string>插件管理</string>
+              <string>插件管理（此插件管理器非原创）</string>
              </property>
             <property name="wordWrap"><bool>true</bool></property></widget>
            </item>
@@ -189,7 +189,7 @@
                </sizepolicy>
               </property>
               <property name="text">
-               <string>在“插件广场”检查</string>
+               <string>在“插件广场”检查（点击后将跳转由RinLit及其社区成员开发的插件广场）</string>
               </property>
              </widget>
             </item>
@@ -542,7 +542,7 @@ FluentLabelBase{color:#7d000000}</string>
                </sizepolicy>
               </property>
               <property name="text">
-               <string>打开“插件广场”</string>
+               <string>打开由RinLit及其社区成员开发的“插件广场”</string>
               </property>
              </widget>
             </item>

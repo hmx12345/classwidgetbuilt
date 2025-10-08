@@ -143,7 +143,7 @@
               </sizepolicy>
              </property>
              <property name="text">
-              <string>如何设置课程表？</string>
+              <string>留空1，课表</string>
              </property>
              <property name="url">
               <url>
@@ -161,7 +161,7 @@
               </sizepolicy>
              </property>
              <property name="text">
-              <string>如何切换主题？</string>
+              <string>2，主题</string>
              </property>
              <property name="url">
               <url>
@@ -197,7 +197,7 @@
               </sizepolicy>
              </property>
              <property name="text">
-              <string>怎么快速设置调休日和换课？</string>
+              <string>3，设置调休日，换课</string>
              </property>
              <property name="url">
               <url>
@@ -215,7 +215,7 @@
               </sizepolicy>
              </property>
              <property name="text">
-              <string>如何开发插件？</string>
+              <string>4，开发插件</string>
              </property>
              <property name="url">
               <url>
@@ -233,7 +233,7 @@
               </sizepolicy>
              </property>
              <property name="text">
-              <string>什么是 CSES？</string>
+              <string>什么是 CSES？（智教中国你为什么要把这个库放到GitHub上面？？？</string>
              </property>
              <property name="url">
               <url>
@@ -269,7 +269,7 @@
               </sizepolicy>
              </property>
              <property name="text">
-              <string>我们的Q群</string>
+              <string>这里还没有</string>
              </property>
             </widget>
            </item>
@@ -282,7 +282,7 @@
               </sizepolicy>
              </property>
              <property name="text">
-              <string>GitHub Discussion</string>
+              <string>任何社区</string>
              </property>
             </widget>
            </item>
@@ -295,7 +295,7 @@
               </sizepolicy>
              </property>
              <property name="text">
-              <string>Discord</string>
+              <string>所以点这里没用</string>
              </property>
             </widget>
            </item>

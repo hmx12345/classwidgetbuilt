@@ -2247,7 +2247,7 @@ class SettingsMenu(FluentWindow):
         open_by_browser.setIcon(fIcon.LINK)
         open_by_browser.clicked.connect(
             lambda: QDesktopServices.openUrl(
-                QUrl(self.tr('https://classwidgets.rinlit.cn/docs-user/'))
+                QUrl(self.tr('https://www.yuque.com/u59805719/pfvgmk/thynbsk9ns8vp268'))
             )
         )
 
@@ -3291,19 +3291,19 @@ class SettingsMenu(FluentWindow):
         github_page = self.findChild(PushButton, "button_github")
         github_page.clicked.connect(
             lambda: QDesktopServices.openUrl(
-                QUrl(self.tr('https://github.com/RinLit-233-shiroko/Class-Widgets'))
+                QUrl(self.tr('https://gitee.com/hmx_0x7c13/Class-Widgets'))
             )
         )
 
         bilibili_page = self.findChild(PushButton, 'button_bilibili')
         bilibili_page.clicked.connect(
-            lambda: QDesktopServices.openUrl(QUrl(self.tr('https://space.bilibili.com/569522843')))
+            lambda: QDesktopServices.openUrl(QUrl(self.tr('https://www.bilibili.com/video/BV1GJ411x7h7/?spm_id_from=333.337.search-card.all.click')))
         )
 
         weblate_page = self.findChild(PushButton, 'button_weblate')
         weblate_page.clicked.connect(
             lambda: QDesktopServices.openUrl(
-                QUrl('https://hosted.weblate.org/engage/class-widgets-1')
+                QUrl('https://www.bilibili.com/video/BV1GJ411x7h7/?spm_id_from=333.337.search-card.all.click')
             )
         )
 
@@ -3315,7 +3315,7 @@ class SettingsMenu(FluentWindow):
             lambda: QDesktopServices.openUrl(
                 QUrl(
                     self.tr(
-                        'https://github.com/RinLit-233-shiroko/Class-Widgets?tab=readme-ov-file#致谢'
+                        'https://www.bilibili.com/video/BV1BK411L7DJ/?spm_id_from=333.337.search-card.all.click'
                     )
                 )
             )

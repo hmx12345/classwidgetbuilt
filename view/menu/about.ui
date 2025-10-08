@@ -125,7 +125,7 @@
          <item>
           <widget class="CaptionLabel" name="CaptionLabel_3">
            <property name="text">
-            <string>Class Widgets 是一款能显示当前课程的桌面组件App。其提供了直观的图形化课程表编辑和美观的桌面组件。</string>
+            <string>一款能显示当前课程的桌面组件App。其提供了直观的图形化课程表编辑和美观的桌面组件。</string>
            </property>
            <property name="alignment">
             <set>Qt::AlignCenter</set>
@@ -394,7 +394,7 @@
               </size>
              </property>
              <property name="text">
-              <string>此项目的 Github</string>
+              <string>此项目的 仓库</string>
              </property>
              <property name="hasIcon" stdset="0">
               <bool>false</bool>
@@ -422,7 +422,7 @@
               </size>
              </property>
              <property name="text">
-              <string>我的 哔哩哔哩 主页</string>
+              <string>千万别点</string>
              </property>
             </widget>
            </item>
@@ -447,7 +447,7 @@
               </size>
              </property>
              <property name="text">
-              <string>翻译此应用</string>
+              <string>你很闲是吗</string>
              </property>
             </widget>
            </item>
@@ -520,7 +520,7 @@
               </size>
              </property>
              <property name="text">
-              <string>鸣谢</string>
+              <string>我们为什么要读书？</string>
              </property>
              <property name="hasIcon" stdset="0">
               <bool>false</bool>
@@ -722,7 +722,7 @@
    <item>
     <widget class="CaptionLabel" name="CaptionLabel_2">
      <property name="text">
-      <string>Copyright © 2025 RinLit, All Rights Reversed.</string>
+      <string>Copyright © 2025 hmx, All Rights Reversed.</string>
      </property>
      <property name="alignment">
       <set>Qt::AlignCenter</set>

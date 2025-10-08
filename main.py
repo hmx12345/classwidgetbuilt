@@ -8,6 +8,30 @@ import re
 import signal
 import subprocess
 import sys
+# Fix for Qt platform plugin initialization on Windows when the installation
+# path contains non-ASCII characters. Qt's QLibraryInfo may return paths with
+# replacement characters on such paths, causing the platform plugin (qwindows)
+# to fail to load. Set QT_QPA_PLATFORM_PLUGIN_PATH to the venv PyQt5 plugins
+# platforms folder before any PyQt5 import.
+if os.name == 'nt':
+    try:
+        venv_root = os.path.dirname(os.path.dirname(sys.executable))
+        # Common venv layout on Windows
+        candidates = [
+            os.path.join(venv_root, 'Lib', 'site-packages', 'PyQt5', 'Qt5', 'plugins', 'platforms'),
+            os.path.join(venv_root, 'lib', 'site-packages', 'PyQt5', 'Qt5', 'plugins', 'platforms'),
+        ]
+        for p in candidates:
+            if os.path.isdir(p):
+                os.environ.setdefault('QT_QPA_PLATFORM_PLUGIN_PATH', p)
+                # also add bin folder (helps load dlls on some installs)
+                bin_dir = os.path.join(os.path.dirname(p), 'bin')
+                if os.path.isdir(bin_dir):
+                    os.environ['PATH'] = bin_dir + os.pathsep + os.environ.get('PATH', '')
+                break
+    except Exception:
+        # don't crash on environment setup
+        pass
 import traceback
 from functools import lru_cache
 from shutil import copy

@@ -208,7 +208,7 @@
        <item>
         <widget class="BodyLabel" name="tips">
          <property name="text">
-          <string>这就到底了吗……(っ °Д °;)っ</string>
+          <string>我是有底线的</string>
          </property>
          <property name="alignment">
           <set>Qt::AlignCenter</set>
